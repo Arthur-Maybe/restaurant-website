@@ -66,18 +66,3 @@ All navigation is managed by the `showPage(pageName)` function in `script.js` an
 ### Removed Parallax Effects
 
 The scroll-based parallax effects for images and the hero section were **commented out** in `script.js` to ensure a standard scrolling experience. If you wish to re-enable them, refer to the commented code block inside the `window.addEventListener('scroll', ...)` function.
-
----
-
-## 🔗 Deployment
-
-This project is a static site and can be deployed easily to any static hosting service.
-
-1.  **GitHub Pages:** Upload the files to a GitHub repository, go to **Settings > Pages**, and select the `main` branch. The site will be hosted at `https://[username].github.io/[repo-name]`.
-2.  **Vercel / Netlify:** Use the platform's CLI or connect to your GitHub repository for instant deployment.
-
----
-
-## 📄 License
-
-This project is open-source and free to use.
